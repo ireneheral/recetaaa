@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Imagen Información</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main id="tarjeta">
+        <div class="receta-item">
+            <img src="img/enchiladas.webp" alt="pastel" id="img-pastel" onclick="mostrarReceta('info-pastel')">
+        </div>
+
+        <div id="info-pastel" class="info-receta oculto">
+            <div class="receta-contenido">
+                <div class="contenido-dividido">
+                    <div class="receta-texto">
+                        <h1>Enchiladas</h1>
+                        <h3>Ingredientes:
+                            Para la salsa:</h3>
+                        <ul>
+                            <li>1 kilo de tomates verdes sin cáscara lavados y enjuagados</li>
+                            <li>2 dientes de ajo y 2 chiles serranos, o más al gusto</li>
+                            <li>1 taza de hojas de cilantro, 1/4 de taza de cebolla blanca picada</li>
+                            <li>1 cucharadita de sal o al gusto 1 cucharada de aceite vegetal</li>
+                        </ul>
+
+                        <h3>Para las enchiladas:</h3>
+                        <ul>
+                            <li>2 tazas de pollo deshebrado cocido en casa o pollo rostizado</li>
+                            <li>Aceite para freír las tortillas</li>
+                            <li>12 tortillas de maíz</li>
+                            <li>1 taza de crema mexicana fresca o espesa </li>
+                           <li>1 taza de queso Cotija o fresco rallado</li>
+                           <li>1/3 de taza de cebolla blanca picada</li>
+
+                        </ul>
+                    </div>
+                    <div class="receta-imagen">
+                        <img src="img/enchiladas.webp" alt="Pay de queso">
+                    </div>
+                </div>
+
+                <button class="boton-cerrar" onclick="cerrarReceta('info-pastel')">Cerrar Receta</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="ejecucion.js"></script>
+</body>
+</html>
